@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi all, I'm NatalieBrownHQ 🎮
 
-<!--
-**NatalieBrownHQ/NatalieBrownHQ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer · Chasing good abstractions
 
-Here are some ideas to get you started:
+### These days
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔨 Building a small CLI tool
+- 🧪 Exploring testing
+- 📚 Learning Swift and TypeScript
+
+### Quick intro
+
+- ⚡ Into history
+- 💬 Ask me about open source
+- 🔭 Currently building a small CLI tool
+- 🌱 Learning Russian and French
+
+### Things I build with
+
+- TypeScript & Node.js, TypeScript, JavaScript & React, PHP, Python & SQL
